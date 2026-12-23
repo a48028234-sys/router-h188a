@@ -13,7 +13,8 @@ jobs:
         uses: actions/checkout@v4
 
       - name: Unzip project
-        run: unzip -o RouterH188A_Final.zip -d project
+        run: unzip -o RouterH188A_V2.zip -d project
+
 
 
       - name: Set up JDK 17
